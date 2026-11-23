@@ -89,22 +89,21 @@
             </ol>
         </section>
 
-
         <section id="registro">
             <h2> Registrar una excusa </h2>
             <p> Introduce los datos del incidente y evaluaremos la credibilidad del caso.</p>
-            <form action=" " class="form-excusa">
+            <form action="paginas/recibida.html" class="form-excusa">
                 <div class="campo">
                     <label for="nombre">Nombre del estudiante</label>
-                    <input type="text" required minlength="2" maxlength="50" id="nombre">
+                    <input type="text" required minlength="2" maxlength="50" id="nombre" name="nombre">
                 </div>
                 <div class="campo">
                     <label for="email">Email</label>
-                    <input type="email" required id="email">
+                    <input type="email" required id="email" name="email">
                 </div>
                 <div class="campo">
                     <label for="fecha">Fecha</label>
-                    <input type="date" id="fecha" required>
+                    <input type="date" id="fecha" name="fecha" required>
                 </div>
                 <div class="campo">
                     <label for="drama">Nivel de dramatismo</label>
@@ -117,33 +116,32 @@
                 </div>
                 <fieldset class="campo">
                     <legend> Categoria principal</legend>
-                    <label for="">
+                    <label>
                         <input type="radio" name="categoria" value="organizacion" required>
                         Problema de organizacion
                     </label>
-                    <label for="">
+                    <label>
                         <input type="radio" name="categoria" value="tecnica" required>
                         Problema tecnico
                     </label>
-                    <label for="">
+                    <label>
                         <input type="radio" name="categoria" value="inexplicable" required>
                         Problema inexplicable
                     </label>
                 </fieldset>
                 <div class="campo campo-check">
-                    <label for="">
+                    <label>
                         <input type="checkbox" name="declaracion" required> Confirmo que esta es mi version de los
                         hechos
                     </label>
                 </div>
                 <div class="campo">
                     <label for="excusa">Declaracion completa</label>
-                    <textarea id="excusa" rows="6" minlenght="20" maxlenght="200" required></textarea>
+                    <textarea id="excusa" name="excusa" rows="6" minlength="20" maxlength="200" required></textarea>
                 </div>
                 <button type="submit">Validar la excusa</button>
             </form>
         </section>
-
 
         <section id="estado">
             <div class="panel-estado">
@@ -160,15 +158,6 @@
                     <span class="valor">1</span>
                 </div>
             </div>
-            <!-- <h2>Estado actual del sistema</h2>
-
-            <p>
-                OPERATIVO · Preparado para recibir nuevas excusas.
-            </p>
-
-            <p>
-                Índice de credibilidad medio del trimestre: información clasificada.
-            </p> -->
         </section>
 
     </main>

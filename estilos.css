@@ -1,21 +1,21 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
-    background-color: #f2f0e8;
-    color: #171717;
+    background-color: #edf3f1;
+    color: #1f2d3d;
     font-size: 16px;
     line-height: 1.6;
 }
 
 header {
-    background-color: #171717;
-    color: #f2f0e8;
+    background-color: #17324d;
+    color: #edf3f1;
     text-align: center;
     padding: 60px 30px;
 }
 
 header p {
-    color: #d7ff3f;
+    color: #8ed8d2;
     font-size: 1rem;
     font-weight: 700;
     margin: 10px 0;
@@ -29,20 +29,20 @@ h1 {
 }
 
 nav {
-    background-color: #d7ff3f;
+    background-color: #8ed8d2;
     text-align: center;
     padding: 16px;
 }
 
 nav a {
-    color: #171717;
+    color: #17324d;
     font-weight: 700;
     text-decoration: none;
     margin: 0 12px;
 }
 
 nav a:hover {
-    color: crimson;
+    color: #c94f3d;
 }
 
 main {
@@ -58,7 +58,7 @@ section {
 }
 
 h2 {
-    color: #171717;
+    color: #1f2d3d;
     font-size: 1.8rem;
     font-weight: 700;
     margin-top: 0;
@@ -69,18 +69,18 @@ p {
 }
 
 .excusa {
-    background-color: #f4f4f4;
+    background-color: #e7efed;
     padding: 20px;
     margin-bottom: 16px;
 }
 
 .excusa h3 {
-    color: #b00020;
+    color: #b13d32;
     margin-top: 0;
 }
 
 #estado {
-    background-color: #171717;
+    background-color: #17324d;
     color: ghostwhite;
 }
 
@@ -101,8 +101,8 @@ li {
 }
 
 footer {
-    background-color: #d7ff3f;
-    color: #171717;
+    background-color: #8ed8d2;
+    color: #17324d;
     text-align: center;
     padding: 24px;
 }
@@ -113,7 +113,7 @@ footer p {
 }
 
 main a {
-    color: #b00020;
+    color: #b13d32;
     font-weight: 700;
     text-decoration: none;
 }
@@ -129,7 +129,7 @@ main a:hover {
 footer a {
     display: inline-block;
     margin-top: 8px;
-    color: #171717;
+    color: #17324d;
     font-weight: 700;
     text-decoration: none;
 }
@@ -145,16 +145,13 @@ footer a:hover {
 }
 
 .evidencia {
-    background-color: #cecbcb;
+    background-color: #dce7e4;
     padding: 1em;
     margin: 1.5em 0;
-    /* border-width: 0.15em;
-    border-style: solid;
-    border-color: #171717; */
-    border: 0.15em solid #171717;
+    border: 0.15em solid #17324d;
 }
 
-.evidencias img {
+.evidencia img {
     max-width: 100%;
     display: block;
 }
@@ -169,16 +166,14 @@ footer a:hover {
     margin-top: 1.5em;
     display: flex;
     gap: 1em;
-    /* justify-content: space-around; */
 }
 
 .dato-estado {
     background-color: #ffffff;
-    color: #171717;
+    color: #17324d;
     padding: 1em;
     margin-bottom: 0.75em;
-    border: 0.15em solid #d7ff3f;
-    /* width: 100%; */
+    border: 0.15em solid #8ed8d2;
     flex: 1;
     box-sizing: border-box;
 }
@@ -191,16 +186,16 @@ footer a:hover {
 }
 
 .valor {
-    color: crimson;
+    color: #17324d;
     display: inline-block;
-    background-color: #d7ff3f;
+    background-color: #f3ca73;
     padding: .3em .6em;
-    border: 0.1em solid #171717;
+    border: 0.1em solid #17324d;
 }
 
 .nivel-credibilidad {
     display: inline-block;
-    background-color: crimson;
+    background-color: #c94f3d;
     color: #ffffff;
     padding: .3em .6em;
     margin-left: .3em;
@@ -208,7 +203,6 @@ footer a:hover {
 
 .grid-evidencias {
     display: grid;
-    /* grid-template-columns: 1fr 1fr; */
     grid-template-columns: repeat(2, 1fr);
     gap: 1em;
 }
@@ -237,11 +231,10 @@ textarea {
     width: 100%;
     box-sizing: border-box;
     padding: 0.8em;
-    background-color: ghostwhite;
-    color: #171717;
-    border: 0.12em solid #171717;
+    background-color: #f7fbfa;
+    color: #1f2d3d;
+    border: 0.12em solid #17324d;
     font: inherit;
-
 }
 
 textarea {
@@ -251,12 +244,12 @@ textarea {
 input:focus,
 select:focus,
 textarea:focus {
-    outline: 0.2em solid #d7ff3f;
+    outline: 0.2em solid #8ed8d2;
     outline-offset: 0.15em;
 }
 
 fieldset.campo {
-    border: 0.12em solid #171717;
+    border: 0.12em solid #17324d;
     padding: 1em;
 }
 
@@ -268,9 +261,9 @@ fieldset.campo label {
 .form-excusa button {
     display: inline-block;
     padding: 0.8em 1.5em;
-    background-color: #171717;
-    color:#d7ff3f;
-    border: 0.12em solid #171717;
+    background-color: #17324d;
+    color: #8ed8d2;
+    border: 0.12em solid #17324d;
     font: inherit;
     font-weight: bold;
     cursor: pointer;
