@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistema experimental para analizar excusas académicas de dudosa credibilidad">
-    <meta name="keywords" content="excusas, estudiantes, detector, excusómetro">
+    <meta name="description" content="Archivo académico de excusas extraordinarias y casos difíciles de explicar">
+    <meta name="keywords" content="excusas, estudiantes, archivo, excusómetro">
     <title>Excusómetro Molón</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
@@ -15,7 +15,7 @@
     <header>
         <p>INSTITUTO DE ANÁLISIS DE EXCUSAS ACADÉMICAS</p>
         <h1>EXCUSÓMETRO MOLÓN</h1>
-        <p>Porque “se me borró solo” merece un procedimiento científico.</p>
+        <p>La verdad está ahí fuera. La entrega, no siempre.</p>
     </header>
 
     <nav aria-label="Navegación principal">
@@ -32,132 +32,142 @@
             <h2>¿Qué hacemos aquí?</h2>
 
             <p>
-                Analizamos excusas académicas mediante tecnología de dudosa fiabilidad,
-                criterios discutibles y una cantidad preocupante de café.
+                Investigamos los misterios que aparecen alrededor de las entregas,
+                los trabajos de clase y los dispositivos que siempre fallan en el peor momento.
             </p>
 
             <p>
-                Nuestro objetivo es determinar si una excusa es razonable, sospechosa
-                o directamente patrimonio cultural del aula.
+                Cada caso se estudia con atención, una pizca de ironía y un criterio
+                que puede variar según la calidad de las pruebas presentadas.
             </p>
         </section>
 
         <section id="archivo">
-            <h2>Archivo de grandes clásicos</h2>
+            <h2>Archivo de casos extraordinarios</h2>
 
             <p>
-                Después de años de investigación de campo, estas son algunas de las
-                especies más frecuentes:
+                Estos son algunos de los incidentes que más se repiten en el entorno académico:
             </p>
 
             <div class="archivo-grid">
                 <article class="excusa">
                     <span class="sello">Caso 01</span>
-                    <h3>Yo juraría que lo había subido</h3>
-
-                    <p>
-                        Excusa habitual cuando el archivo no aparece.
-                    </p>
-
-                    <a href="paginas/expediente.html">
-                        Abrir expediente X-404 →
-                    </a>
+                    <h3>El USB ha decidido tomarse vacaciones</h3>
+                    <p>El dispositivo funcionaba perfectamente hasta que llegó el momento de entregar el trabajo.</p>
+                    <a href="paginas/expediente.html">Consultar expediente USB-01 →</a>
                 </article>
+
                 <article class="excusa">
                     <span class="sello">Caso 02</span>
-                    <h3>En mi ordenador sí funcionaba</h3>
-                    <p>Una de las grandes aportaciones de la informática: funciona hasta que alguien más lo abre.</p>
+                    <h3>Mi ordenador ha entrado en huelga</h3>
+                    <p>Actualizaciones inesperadas, pantalla congelada y un reinicio que tarda más que la clase.</p>
                 </article>
+
                 <article class="excusa">
                     <span class="sello">Caso 03</span>
-                    <h3>GitHub estaba raro</h3>
-                    <p>Diagnóstico técnico ampliamente utilizado cuando el último commit es de hace tres semanas.</p>
+                    <h3>El archivo estaba bien hasta que lo abrí</h3>
+                    <p>La versión final se convierte misteriosamente en un documento vacío o irreconocible.</p>
                 </article>
             </div>
         </section>
 
         <section id="protocolo">
-            <h2>Protocolo oficial de análisis</h2>
+            <h2>Protocolo de investigación</h2>
 
             <p>
-                Toda excusa que entra en nuestras instalaciones pasa por un
-                procedimiento extremadamente riguroso:
+                Para estudiar cada incidente, el comité sigue una serie de pasos
+                que garantizan una revisión ordenada:
             </p>
 
             <ol>
-                <li>Escuchar la excusa manteniendo una expresión neutral.</li>
-                <li>Comprobar si contiene las palabras “GitHub”, “wifi” o “se borró”.</li>
-                <li>Evaluar el nivel de dramatismo.</li>
-                <li>Buscar contradicciones científicamente sospechosas.</li>
-                <li>Emitir un veredicto con autoridad completamente inventada.</li>
+                <li>Registrar la explicación inicial del estudiante.</li>
+                <li>Identificar el dispositivo, archivo o servicio implicado.</li>
+                <li>Revisar las pruebas disponibles y la fecha del incidente.</li>
+                <li>Contrastar la explicación con los indicios encontrados.</li>
+                <li>Asignar un nivel de credibilidad y redactar una conclusión.</li>
             </ol>
         </section>
 
         <section id="estado">
             <h2>Estado actual del sistema</h2>
+
             <div class="panel-estado">
                 <div class="dato-estado">
                     <span class="etiqueta">Sistema</span>
                     <span class="valor">Operativo</span>
                 </div>
+
                 <div class="dato-estado">
-                    <span class="etiqueta">Credibilidad media</span>
-                    <span class="valor">Clasificada</span>
+                    <span class="etiqueta">Nivel de sospecha</span>
+                    <span class="valor">Moderado</span>
                 </div>
-                 <div class="dato-estado">
-                    <span class="etiqueta">Expedientes abiertos</span>
-                    <span class="valor">1</span>
+
+                <div class="dato-estado">
+                    <span class="etiqueta">Casos destacados</span>
+                    <span class="valor">3</span>
                 </div>
             </div>
         </section>
 
         <section id="presentar-excusa">
             <h2>Presenta tu excusa</h2>
-            <p>Es una simulación; las respuestas aparecen en la URL de confirmación. No incluyas datos personales.</p>
+            <p>Rellena el formulario con los datos del incidente y explica qué ha ocurrido.</p>
+
             <form action="confirmacion.html" method="get">
                 <div class="campo">
-                    <label for="alias">Alias ficticio</label>
-                    <input type="text" id="alias" name="alias" required>
+                    <label for="nombre">Nombre o alias</label>
+                    <input type="text" id="nombre" name="nombre" autocomplete="name" minlength="2" maxlength="40" required>
                 </div>
+
                 <div class="campo">
-                    <label for="fecha">Fecha aproximada del incidente</label>
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" autocomplete="email" required>
+                </div>
+
+                <div class="campo">
+                    <label for="fecha">Fecha del incidente</label>
                     <input type="date" id="fecha" name="fecha" required>
                 </div>
+
                 <div class="campo">
-                    <label for="tipo">Tipo de incidente</label>
-                    <select id="tipo" name="tipo" required>
+                    <label for="categoria">Categoría del incidente</label>
+                    <select id="categoria" name="categoria" required>
                         <option value="">Selecciona una categoría</option>
-                        <option value="entrega">La entrega desapareció</option>
-                        <option value="tecnico">Fallo técnico inexplicable</option>
-                        <option value="tiempo">Confusión con la fecha</option>
-                        <option value="otro">Otro misterio académico</option>
+                        <option value="dispositivo">Problema con un dispositivo</option>
+                        <option value="archivo">Archivo perdido o dañado</option>
+                        <option value="plataforma">Fallo de una plataforma</option>
+                        <option value="organizacion">Error de organización</option>
+                        <option value="otro">Otro incidente</option>
                     </select>
                 </div>
+
                 <fieldset class="campo">
-                    <legend>¿Cuándo ocurrió?</legend>
-                    <label class="opcion"><input type="radio" name="momento" value="hoy" required> Hoy</label>
-                    <label class="opcion"><input type="radio" name="momento" value="esta-semana"> Esta semana</label>
-                    <label class="opcion"><input type="radio" name="momento" value="antes"> Hace más tiempo</label>
+                    <legend>¿Qué gravedad tuvo?</legend>
+                    <label class="opcion"><input type="radio" name="gravedad" value="leve" required> Leve</label>
+                    <label class="opcion"><input type="radio" name="gravedad" value="media"> Media</label>
+                    <label class="opcion"><input type="radio" name="gravedad" value="critica"> Crítica</label>
                 </fieldset>
+
                 <div class="campo">
-                    <label for="relato">Relato de los hechos</label>
-                    <textarea id="relato" name="relato" rows="5" minlength="12" maxlength="500" required></textarea>
+                    <label for="relato">Descripción de lo ocurrido</label>
+                    <textarea id="relato" name="relato" rows="5" minlength="15" maxlength="600" placeholder="Explica los hechos y las pruebas que tienes..." required></textarea>
                 </div>
+
                 <label class="opcion consentimiento">
-                    <input type="checkbox" name="acepta-reglamento" value="si" required>
-                    Confirmo que este relato se presenta con fines humorísticos.
+                    <input type="checkbox" id="declaracion" name="declaracion" value="confirmada" required>
+                    Confirmo que la información introducida corresponde al caso que quiero presentar.
                 </label>
-                <button type="submit">Enviar al comité</button>
+
+                <button type="submit">Enviar excusa</button>
             </form>
         </section>
 
     </main>
 
     <footer>
-        <p>Excusómetro Molón · Ciencia, rigor y sospechas desde 2026.</p>
-
+        <p>Excusómetro Molón · Departamento de Incidencias Académicas · 2026.</p>
         <a href="https://github.com/jmartinez1208/EduardoJavier_Excusometro" target="_blank" rel="noopener noreferrer">
-            Código fuente en GitHub
+            Consultar el proyecto en GitHub
         </a>
     </footer>
 
