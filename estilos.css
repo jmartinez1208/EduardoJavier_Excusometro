@@ -3,8 +3,12 @@ body {
     margin: 0;
     background-color: #f2f0e8;
     color: #171717;
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.6;
+}
+
+* {
+    box-sizing: border-box;
 }
 
 header {
@@ -32,6 +36,9 @@ nav {
     background-color: #d7ff3f;
     text-align: center;
     padding: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 nav a {
@@ -39,6 +46,7 @@ nav a {
     font-weight: 700;
     text-decoration: none;
     margin: 0 12px;
+    display: inline-block;
 }
 
 nav a:hover {
@@ -46,15 +54,16 @@ nav a:hover {
 }
 
 main {
-    max-width: 900px;
+    max-width: 68rem;
     margin: auto;
-    padding: 40px 30px;
+    padding: 2.5rem 1.875rem;
 }
 
 section {
     background-color: #ffffff;
     margin-bottom: 24px;
     padding: 30px;
+    scroll-margin-top: 5rem;
 }
 
 h2 {
@@ -71,7 +80,25 @@ p {
 .excusa {
     background-color: #f4f4f4;
     padding: 20px;
-    margin-bottom: 16px;
+    margin: 0;
+    overflow: auto;
+    border-left: 0.25rem solid #b00020;
+}
+
+.archivo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 1rem;
+}
+
+.sello {
+    float: right;
+    margin-left: 0.75rem;
+    padding: 0.2rem 0.5rem;
+    background: #d7ff3f;
+    border: 1px solid #171717;
+    font-size: 0.8rem;
+    font-weight: 700;
 }
 
 .excusa h3 {
@@ -148,9 +175,6 @@ footer a:hover {
     background-color: #cecbcb;
     padding: 1em;
     margin: 1.5em 0;
-    /* border-width: 0.15em;
-    border-style: solid;
-    border-color: #171717; */
     border: 0.15em solid #171717;
 }
 
@@ -169,7 +193,6 @@ footer a:hover {
     margin-top: 1.5em;
     display: flex;
     gap: 1em;
-    /* justify-content: space-around; */
 }
 
 .dato-estado {
@@ -178,7 +201,6 @@ footer a:hover {
     padding: 1em;
     margin-bottom: 0.75em;
     border: 0.15em solid #d7ff3f;
-    /* width: 100%; */
     flex: 1;
     box-sizing: border-box;
 }
@@ -208,7 +230,119 @@ footer a:hover {
 
 .grid-evidencias{
     display: grid;
-    /* grid-template-columns: 1fr 1fr; */
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
     gap: 1em;
+}
+
+figure {
+    margin: 0;
+}
+
+form {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.campo {
+    display: grid;
+    gap: 0.4rem;
+    min-width: 0;
+}
+
+fieldset.campo {
+    border: 1px solid #777;
+    padding: 1rem;
+}
+
+.opcion {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.55rem;
+}
+
+.opcion input {
+    margin-top: 0.35rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #777;
+    border-radius: 0.2rem;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button,
+.boton-enlace {
+    display: inline-block;
+    width: fit-content;
+    padding: 0.75rem 1rem;
+    border: 2px solid #171717;
+    background: #d7ff3f;
+    color: #171717;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.boton-enlace:hover {
+    background: #171717;
+    color: #ffffff;
+}
+
+.confirmacion {
+    position: relative;
+    text-align: center;
+}
+
+.confirmacion::before {
+    content: "✓";
+    display: block;
+    width: 3rem;
+    height: 3rem;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background: #d7ff3f;
+    font-size: 2rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 42rem) {
+    header {
+        padding: 2.5rem 1rem;
+    }
+
+    h1 {
+        font-size: clamp(2.2rem, 11vw, 3.5rem);
+        overflow-wrap: anywhere;
+    }
+
+    nav {
+        padding: 0.5rem;
+    }
+
+    nav a {
+        margin: 0.25rem 0.4rem;
+    }
+
+    main {
+        padding: 1.25rem 1rem;
+    }
+
+    section {
+        padding: 1.25rem;
+    }
+
+    .panel-estado {
+        flex-direction: column;
+    }
 }

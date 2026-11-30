@@ -18,11 +18,12 @@
         <p>Porque “se me borró solo” merece un procedimiento científico.</p>
     </header>
 
-    <nav>
-        <a href="#que-hacemos">Qué hacemos?</a>
+    <nav aria-label="Navegación principal">
+        <a href="#que-hacemos">Qué hacemos</a>
         <a href="#archivo">Archivo</a>
         <a href="#protocolo">Protocolo</a>
         <a href="#estado">Estado</a>
+        <a href="#presentar-excusa">Presentar una excusa</a>
     </nav>
 
     <main>
@@ -49,34 +50,30 @@
                 especies más frecuentes:
             </p>
 
-            <article class="excusa">
-                <h3>Yo juraría que lo había subido</h3>
+            <div class="archivo-grid">
+                <article class="excusa">
+                    <span class="sello">Caso 01</span>
+                    <h3>Yo juraría que lo había subido</h3>
 
-                <p>
-                    Excusa habitual cuando el archivo no aparece.
-                </p>
+                    <p>
+                        Excusa habitual cuando el archivo no aparece.
+                    </p>
 
-                <a href="paginas/expediente.html">
-                    Abrir expediente X-404 →
-                </a>
-            </article>
-            <article class="excusa">
-                <h3>En mi ordenador sí funcionaba</h3>
-                <p>Una de las grandes aportaciones de la infomática</p>
-                <a href="paginas/expediente.html">Abrir expediente</a>
-            </article>
-            <article class="excusa">
-                <h3>GitHub estaba raro</h3>
-                <p>Diagnóstico técnico ampliamente utilizado </p>
-            </article>
-
-            <!-- <ul>
-                <li>“Yo juraría que lo había subido.”</li>
-                <li>“En mi ordenador sí funcionaba.”</li>
-                <li>“GitHub estaba raro.”</li>
-                <li>“Pensaba que era para la semana que viene.”</li>
-                <li>“Lo tenía hecho, pero no encuentro el archivo.”</li>
-            </ul> -->
+                    <a href="paginas/expediente.html">
+                        Abrir expediente X-404 →
+                    </a>
+                </article>
+                <article class="excusa">
+                    <span class="sello">Caso 02</span>
+                    <h3>En mi ordenador sí funcionaba</h3>
+                    <p>Una de las grandes aportaciones de la informática: funciona hasta que alguien más lo abre.</p>
+                </article>
+                <article class="excusa">
+                    <span class="sello">Caso 03</span>
+                    <h3>GitHub estaba raro</h3>
+                    <p>Diagnóstico técnico ampliamente utilizado cuando el último commit es de hace tres semanas.</p>
+                </article>
+            </div>
         </section>
 
         <section id="protocolo">
@@ -97,6 +94,7 @@
         </section>
 
         <section id="estado">
+            <h2>Estado actual del sistema</h2>
             <div class="panel-estado">
                 <div class="dato-estado">
                     <span class="etiqueta">Sistema</span>
@@ -111,15 +109,46 @@
                     <span class="valor">1</span>
                 </div>
             </div>
-            <!-- <h2>Estado actual del sistema</h2>
+        </section>
 
-            <p>
-                OPERATIVO · Preparado para recibir nuevas excusas.
-            </p>
-
-            <p>
-                Índice de credibilidad medio del trimestre: información clasificada.
-            </p> -->
+        <section id="presentar-excusa">
+            <h2>Presenta tu excusa</h2>
+            <p>Es una simulación; las respuestas aparecen en la URL de confirmación. No incluyas datos personales.</p>
+            <form action="confirmacion.html" method="get">
+                <div class="campo">
+                    <label for="alias">Alias ficticio</label>
+                    <input type="text" id="alias" name="alias" required>
+                </div>
+                <div class="campo">
+                    <label for="fecha">Fecha aproximada del incidente</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                <div class="campo">
+                    <label for="tipo">Tipo de incidente</label>
+                    <select id="tipo" name="tipo" required>
+                        <option value="">Selecciona una categoría</option>
+                        <option value="entrega">La entrega desapareció</option>
+                        <option value="tecnico">Fallo técnico inexplicable</option>
+                        <option value="tiempo">Confusión con la fecha</option>
+                        <option value="otro">Otro misterio académico</option>
+                    </select>
+                </div>
+                <fieldset class="campo">
+                    <legend>¿Cuándo ocurrió?</legend>
+                    <label class="opcion"><input type="radio" name="momento" value="hoy" required> Hoy</label>
+                    <label class="opcion"><input type="radio" name="momento" value="esta-semana"> Esta semana</label>
+                    <label class="opcion"><input type="radio" name="momento" value="antes"> Hace más tiempo</label>
+                </fieldset>
+                <div class="campo">
+                    <label for="relato">Relato de los hechos</label>
+                    <textarea id="relato" name="relato" rows="5" minlength="12" maxlength="500" required></textarea>
+                </div>
+                <label class="opcion consentimiento">
+                    <input type="checkbox" name="acepta-reglamento" value="si" required>
+                    Confirmo que este relato se presenta con fines humorísticos.
+                </label>
+                <button type="submit">Enviar al comité</button>
+            </form>
         </section>
 
     </main>
@@ -127,7 +156,7 @@
     <footer>
         <p>Excusómetro Molón · Ciencia, rigor y sospechas desde 2026.</p>
 
-        <a href="https://github.com/mariapla/Excusometro-FUAB" target="_blank">
+        <a href="https://github.com/jmartinez1208/EduardoJavier_Excusometro" target="_blank" rel="noopener noreferrer">
             Código fuente en GitHub
         </a>
     </footer>
