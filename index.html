@@ -111,52 +111,50 @@
         </section>
 
         <section id="presentar-excusa">
-            <h2>Presenta tu excusa</h2>
-            <p>Rellena el formulario con los datos del incidente y explica qué ha ocurrido.</p>
+            <h2>Registrar una excusa</h2>
+            <p>Completa los siguientes datos para registrar tu excusa.</p>
 
             <form action="confirmacion.html" method="get">
                 <div class="campo">
-                    <label for="nombre">Nombre o alias</label>
+                    <label for="nombre">Nombre del estudiante</label>
                     <input type="text" id="nombre" name="nombre" autocomplete="name" minlength="2" maxlength="40" required>
                 </div>
 
                 <div class="campo">
-                    <label for="correo">Correo electrónico</label>
+                    <label for="correo">Email</label>
                     <input type="email" id="correo" name="correo" autocomplete="email" required>
                 </div>
 
                 <div class="campo">
-                    <label for="fecha">Fecha del incidente</label>
+                    <label for="fecha">Fecha</label>
                     <input type="date" id="fecha" name="fecha" required>
                 </div>
 
                 <div class="campo">
-                    <label for="categoria">Categoría del incidente</label>
+                    <label for="categoria">Nivel de dramatismo</label>
                     <select id="categoria" name="categoria" required>
-                        <option value="">Selecciona una categoría</option>
-                        <option value="dispositivo">Problema con un dispositivo</option>
-                        <option value="archivo">Archivo perdido o dañado</option>
-                        <option value="plataforma">Fallo de una plataforma</option>
-                        <option value="organizacion">Error de organización</option>
-                        <option value="otro">Otro incidente</option>
+                        <option value="">Selecciona un nivel</option>
+                        <option value="bajo">Bajo</option>
+                        <option value="medio">Medio</option>
+                        <option value="alto">Alto</option>
                     </select>
                 </div>
 
                 <fieldset class="campo">
-                    <legend>¿Qué gravedad tuvo?</legend>
-                    <label class="opcion"><input type="radio" name="gravedad" value="leve" required> Leve</label>
-                    <label class="opcion"><input type="radio" name="gravedad" value="media"> Media</label>
-                    <label class="opcion"><input type="radio" name="gravedad" value="critica"> Crítica</label>
+                    <legend>Categoría principal</legend>
+                    <label class="opcion"><input type="radio" name="categoria" value="organizacion" required> Problema de organización</label>
+                    <label class="opcion"><input type="radio" name="categoria" value="tecnico"> Problema técnico</label>
+                    <label class="opcion"><input type="radio" name="categoria" value="inexplicable"> Problema inexplicable</label>
                 </fieldset>
 
                 <div class="campo">
-                    <label for="relato">Descripción de lo ocurrido</label>
-                    <textarea id="relato" name="relato" rows="5" minlength="15" maxlength="600" placeholder="Explica los hechos y las pruebas que tienes..." required></textarea>
+                    <label for="relato">Declaración completa</label>
+                    <textarea id="relato" name="relato" rows="5" minlength="15" maxlength="600" placeholder="Explica tu excusa..." required></textarea>
                 </div>
 
                 <label class="opcion consentimiento">
                     <input type="checkbox" id="declaracion" name="declaracion" value="confirmada" required>
-                    Confirmo que la información introducida corresponde al caso que quiero presentar.
+                    Confirmo que los datos introducidos son correctos.
                 </label>
 
                 <button type="submit">Enviar excusa</button>
