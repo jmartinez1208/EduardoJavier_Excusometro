@@ -4,89 +4,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Expediente clasificado del Excusómetro Molón">
-
-    <title>Expediente X-404</title>
-
+    <meta name="description" content="Expediente del caso USB-01 del Excusómetro Molón">
+    <title>Expediente USB-01 · Excusómetro Molón</title>
     <link rel="stylesheet" href="../estilos.css">
 </head>
 
 <body class="expediente">
 
     <header>
-        <p>ARCHIVO CONFIDENCIAL · NIVEL DE RIESGO: SOSPECHOSO</p>
-        <h1>EXPEDIENTE X-404</h1>
-        <p>“Yo juraría que lo había subido.”</p>
+        <p>ARCHIVO DE INCIDENCIAS · CASO EN INVESTIGACIÓN</p>
+        <h1>EXPEDIENTE USB-01</h1>
+        <p>“El USB ha decidido tomarse vacaciones.”</p>
     </header>
 
     <main>
 
-        <section>
+        <section class="resumen-expediente">
+            <span class="etiqueta-confidencial">CASO 01 · PRIORIDAD MEDIA</span>
             <h2>Descripción del incidente</h2>
-
             <p>
-                El sujeto afirma haber realizado correctamente la entrega,
-                aunque no existe evidencia conocida de dicha acción.
+                El estudiante asegura que guardó el trabajo en una memoria USB.
+                Al conectar el dispositivo en el aula, la carpeta de la entrega
+                había desaparecido sin dejar rastro.
             </p>
         </section>
 
         <section>
             <h2>Indicios encontrados</h2>
-
             <ul>
-                <li>No existe commit.</li>
-                <li>No existe push.</li>
-                <li>No existe captura.</li>
-                <li>GitHub funciona con absoluta normalidad.</li>
+                <li>La memoria USB aparece conectada correctamente.</li>
+                <li>El dispositivo contiene carpetas de cursos anteriores.</li>
+                <li>No se encuentra una copia reciente del documento.</li>
+                <li>El estudiante recuerda haber visto el archivo “hace un momento”.</li>
             </ul>
         </section>
 
         <section>
-            <h2>Declaración del sospechoso</h2>
-
+            <h2>Declaración del estudiante</h2>
             <p>
-                “Yo lo vi subir. Salió una cosa verde y todo.”
+                “Lo guardé antes de salir de casa. Igual el USB necesitaba descansar
+                porque llevaba toda la semana trabajando.”
             </p>
         </section>
 
         <section class="evidencias">
             <h2>Evidencias del caso</h2>
-            <p>Material recopilado</p>
+            <p>Material revisado durante la investigación:</p>
+
             <div class="grid-evidencias">
                 <figure class="evidencia">
-                    <img src="../img/evidencia-github.png" alt="Panel de GitHub sin confirmación de una entrega">
-                    <figcaption>
-                        Evidencia 01 · No aparece el registro de entrega.
-                    </figcaption>
+                    <img src="../img/evidencia-github.png" alt="Captura del repositorio donde se revisa si existe una entrega reciente">
+                    <figcaption>Evidencia 01 · Revisión del historial de entregas.</figcaption>
                 </figure>
+
                 <figure class="evidencia">
-                    <img src="../img/evidencia-error.jpg" alt="Mensaje de error mostrado durante la revisión">
-                    <figcaption>
-                        Evidencia 02 · Captura aportada por el sospechoso.
-                    </figcaption>
+                    <img src="../img/evidencia-error.jpg" alt="Mensaje de error mostrado durante la revisión del archivo">
+                    <figcaption>Evidencia 02 · Incidencia comunicada por el estudiante.</figcaption>
                 </figure>
-
             </div>
-
         </section>
 
         <section>
             <h2>Veredicto provisional</h2>
-
             <p>
                 Nivel de credibilidad:
-                <span class="nivel-credibilidad">preocupantemente bajo.</span>
+                <span class="nivel-credibilidad">pendiente de nuevas pruebas.</span>
             </p>
+            <p>Se recomienda comprobar si existe una copia del documento en otro dispositivo.</p>
         </section>
 
         <p class="volver">
-            <a href="../index.html#archivo">Volver al archivo de excusas</a>
+            <a href="../index.html#archivo">← Volver al archivo de casos</a>
         </p>
 
     </main>
 
     <footer>
-        <p>Documento clasificado · Excusómetro Molón</p>
+        <p>Documento de investigación · Excusómetro Molón</p>
     </footer>
 
 </body>
